@@ -114,7 +114,7 @@ Grid search over learning rate and dropout rate:
 git clone <your-repo-url>
 cd skin-lesion-cnn-project
 pip install -r requirements.txt
-jupyter notebook notebook.ipynb
+jupyter notebook skin_lesion_cnn.ipynb
 ```
 
 ---
